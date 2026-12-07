@@ -1,5 +1,5 @@
 # Gerenciador de Tarefas
-- Este é gerenciador de tarefas desenvolvido em Python que roda no terminal e salva os dados em JSON
+- Gerenciador de tarefas desenvolvido em Python que roda no terminal e salva os dados em JSON
 
 ## Funcionalidades
 - O gerenciador adiciona, lista, remove e conclui tarefas.
